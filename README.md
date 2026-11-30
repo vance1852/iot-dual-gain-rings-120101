@@ -4,7 +4,7 @@ fixtures/program.txt 保存现场规程或设备约定。fixtures/records.json �
 
 ## 交换约定
 
-区间均为半开。hi 是高增益，lo 是低增益。hi 按 0—4095 计数，达到 max 为削顶并影响随后的 recovery 样本。lo 的 noise 内没有光强分辨力。slots 是环长，hold 配额以两路已占的总样本数为准；可同时锁不连续区间。readDue 为触发后回读截止计数。
+区间均为半开。hi 是高增益，lo 是低增益。hi 按 0—4095 计数，达到 max 为削顶并影响随后的 recovery 样本。lo 的 noise 内没有光强分辨力。slots 是环长，hold 配额以两路已占的总样本数为准，可同时锁不连续区间；设备可以先为尚未写入的部分保留位置。readDue 为触发后回读截止计数。samples 是模拟设备侧原始计数，已回读的区间由 read 报文给出。calibrationMaxResidual 为高增益等效计数残差上限。
 
 ## 读取资料
 
